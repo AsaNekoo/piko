@@ -3,6 +3,7 @@ package app.crimera.patches.newx.settings
 import app.crimera.patches.downloader.downloaderManifestPatch
 import app.crimera.patches.newx.misc.bringbacktwitter.bringBackTwitterPatch
 import app.crimera.patches.newx.misc.clone.clonePatch
+import app.crimera.patches.newx.misc.customlinks.newXHandleCustomLinksPatch
 import app.morphe.patcher.patch.ApkArchitecture
 import app.morphe.patcher.patch.InstallerType
 import app.morphe.patcher.patch.Patch
@@ -51,6 +52,7 @@ class SettingsAggregateValidationTest {
             downloaderManifestPatch,
             clonePatch,
             bringBackTwitterPatch,
+            newXHandleCustomLinksPatch,
         )
         fun Patch.requiresStandardInstall(visited: MutableSet<Patch> = mutableSetOf()): Boolean =
             visited.add(this) && (this in standardOnly || dependencies.any { it.requiresStandardInstall(visited) })
