@@ -1,3 +1,9 @@
+## [3.13.0](https://github.com/AsaNekoo/piko/compare/v3.12.0...v3.13.0) (2026-12-21)
+
+### ✨ New Features
+
+* **NewX:** Handle custom twitter links ([1bd5adf](https://github.com/AsaNekoo/piko/commit/1bd5adf7e7f53e4c4361cf98d396e01c42ea6394))
+
 ## [3.12.0](https://github.com/crimera/piko/compare/v3.11.1...v3.12.0) (2026-12-06)
 
 ### 🐛 Bug Fixes
