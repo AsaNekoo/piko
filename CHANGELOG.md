@@ -1,3 +1,16 @@
+## [4.0.0](https://github.com/AsaNekoo/piko/compare/v3.13.0...v4.0.0) (2026-12-22)
+
+### ⚠ BREAKING CHANGES
+
+* Only "NewX: Handle custom twitter links" remains.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Mnn8oWRCnzWwqZLmmqZAoy
+
+### ✨ New Features
+
+* Remove every patch except NewX: Handle custom twitter links ([5f36a4b](https://github.com/AsaNekoo/piko/commit/5f36a4b8ca2cb563f957ca947f896e46635d3015))
+
 ## [3.13.0](https://github.com/AsaNekoo/piko/compare/v3.12.0...v3.13.0) (2026-12-21)
 
 ### ✨ New Features

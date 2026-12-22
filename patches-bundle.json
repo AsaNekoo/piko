@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-21T11:50:54",
-  "description": "## [3.13.0](https://github.com/AsaNekoo/piko/compare/v3.12.0...v3.13.0) (2026-12-21)\n\n### ✨ New Features\n\n* **NewX:** Handle custom twitter links ([1bd5adf](https://github.com/AsaNekoo/piko/commit/1bd5adf7e7f53e4c4361cf98d396e01c42ea6394))",
-  "download_url": "https://github.com/AsaNekoo/piko/releases/download/v3.13.0/patches-3.13.0.mpp",
-  "signature_download_url": "https://github.com/AsaNekoo/piko/releases/download/v3.13.0/patches-3.13.0.mpp.asc",
-  "version": "3.13.0"
+  "created_at": "2026-12-22T11:59:59",
+  "description": "## [4.0.0](https://github.com/AsaNekoo/piko/compare/v3.13.0...v4.0.0) (2026-12-22)\n\n### ⚠ BREAKING CHANGES\n\n* Only \"NewX: Handle custom twitter links\" remains.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01Mnn8oWRCnzWwqZLmmqZAoy\n\n### ✨ New Features\n\n* Remove every patch except NewX: Handle custom twitter links ([5f36a4b](https://github.com/AsaNekoo/piko/commit/5f36a4b8ca2cb563f957ca947f896e46635d3015))",
+  "download_url": "https://github.com/AsaNekoo/piko/releases/download/v4.0.0/patches-4.0.0.mpp",
+  "signature_download_url": "https://github.com/AsaNekoo/piko/releases/download/v4.0.0/patches-4.0.0.mpp.asc",
+  "version": "4.0.0"
 }
