@@ -13,9 +13,9 @@ import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.os.Bundle;
 
-import androidx.annotation.Nullable;
+import android.util.Log;
 
-import app.morphe.extension.newx.settings.NewXLogger;
+import androidx.annotation.Nullable;
 
 /**
  * Receives links to custom Twitter domains (vxtwitter, fxtwitter, fixupx, xcancel, ...), rewrites
@@ -28,6 +28,7 @@ import app.morphe.extension.newx.settings.NewXLogger;
 public final class CustomLinkRedirectActivity extends Activity {
     static final String TARGET_ACTIVITY_META_DATA = "piko.custom_links.target_activity";
     private static final String CANONICAL_HOST = "x.com";
+    private static final String TAG = "piko";
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -35,7 +36,7 @@ public final class CustomLinkRedirectActivity extends Activity {
         try {
             redirect();
         } catch (Exception e) {
-            NewXLogger.printException(() -> "Failed to open custom link", e);
+            Log.e(TAG, "Failed to open custom link", e);
         }
         finish();
     }
@@ -47,7 +48,7 @@ public final class CustomLinkRedirectActivity extends Activity {
 
         String targetActivity = readTargetActivity();
         if (targetActivity == null) {
-            NewXLogger.printInfo(() -> "Custom link target activity is missing");
+            Log.w(TAG, "Custom link target activity is missing");
             return;
         }
 
